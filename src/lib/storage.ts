@@ -11,7 +11,7 @@ import { createId } from './validation';
 const STORAGE_KEYS = {
   state: 'paperbro:calculator-state:v1',
   history: 'paperbro:history:v1',
-  theme: 'paperbro:theme:v1',
+  theme: 'paperbro:theme:v2',
   profiles: 'paperbro:profiles:v1',
 } as const;
 
@@ -29,7 +29,7 @@ export function createInitialCalculatorState(): ActiveCalculatorState {
   return {
     category: 'pap',
     customTargetPercent: 60,
-    moduleInputMode: 'direct',
+    moduleInputMode: 'modules',
     directModuleAggregate: '',
     rules: createDefaultRules(),
     numModules: 5,
@@ -54,9 +54,9 @@ function getStorage(): Storage | null {
 export function loadTheme(storage: Storage | null = getStorage()): ThemeMode {
   try {
     const value = storage?.getItem(STORAGE_KEYS.theme);
-    return value === 'light' ? 'light' : 'dark';
+    return value === 'dark' ? 'dark' : 'light';
   } catch {
-    return 'dark';
+    return 'light';
   }
 }
 

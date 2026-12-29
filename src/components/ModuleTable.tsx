@@ -118,8 +118,8 @@ export function ModuleTable({
       >
         {(
           [
-            { id: 'direct', label: `Module aggregate /${moduleWeight}` },
             { id: 'modules', label: 'Individual modules' },
+            { id: 'direct', label: `Module aggregate /${moduleWeight}` },
           ] as const
         ).map((tab) => {
           const active = inputMode === tab.id;

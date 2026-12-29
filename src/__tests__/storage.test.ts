@@ -99,10 +99,10 @@ describe('local storage persistence and history (v2 schema)', () => {
     expect(loadProfiles(storage)).toEqual(['Paper 1', 'Paper 2']);
   });
 
-  it('remembers theme preference defaulting to dark', () => {
+  it('remembers theme preference defaulting to light', () => {
     const storage = createMemoryStorage();
-    expect(loadTheme(storage)).toBe('dark');
-    saveTheme('light', storage);
     expect(loadTheme(storage)).toBe('light');
+    saveTheme('dark', storage);
+    expect(loadTheme(storage)).toBe('dark');
   });
 });

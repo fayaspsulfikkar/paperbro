@@ -16,8 +16,8 @@ export default defineConfig({
         short_name: 'PaperBro',
         description:
           'Simple, mathematically exact semester exam calculator supporting Regular, PAP, and custom targets.',
-        theme_color: '#000000',
-        background_color: '#000000',
+        theme_color: '#FAFAFA',
+        background_color: '#FAFAFA',
         display: 'standalone',
         start_url: '/',
         icons: [
