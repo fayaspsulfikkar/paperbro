@@ -2,6 +2,8 @@
 
 A minimal, mathematically exact, offline-capable web application for calculating required semester paper examination marks based on the verified `40 + 60 = 100` examination structure.
 
+**Live Website:** https://gradient-exam-calculator.vercel.app
+
 ## Examination Structure
 
 - **Previous module assessments**: `40` marks (configurable under Advanced exam settings).
@@ -23,7 +25,7 @@ A minimal, mathematically exact, offline-capable web application for calculating
 - Final aggregate: `Module contribution + Total paper examination marks out of 60`.
 - Required marks are rounded **upward** to the selected marking increment (`0.1` default, `0.01`, `0.5`, `1`). Impossible targets are never silently clamped.
 
-## Commands
+## Local Development
 
 ```bash
 npm install
@@ -34,6 +36,14 @@ npm run build       # Typecheck, build production bundle + PWA service worker
 npm run preview     # Preview production build locally
 ```
 
+## Features
+
+- Direct portal aggregate entry (`/40`) or individual module marks table (`/10` theory + `/10` practical)
+- Instant live calculation with no login or backend required
+- Expandable **How can I distribute these marks?** simulator with editable subject marks, suggested splits, and live `PASSED` / `FAILED` practical cutoff checks
+- **How is this calculated?**, **What about my remaining modules?** (with reverse calculator), **Compare other targets** chart, and **Advanced exam settings**
+- Local-only history, paper profiles, PNG/PDF report export, light/dark themes, and offline PWA support
+
 ## Deployment
 
-Compiles to a static site inside `dist/` with no backend or environment variables required. Compatible with Vercel, Netlify, and Cloudflare Pages (`npm run build` → `dist`).
+Connected directly to Vercel from `main`. Every push to `main` automatically triggers a production deployment (`npm run build` → `dist/`).
