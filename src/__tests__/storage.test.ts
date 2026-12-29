@@ -65,8 +65,8 @@ describe('local storage persistence and history (v2 schema)', () => {
 
   it('recovers gracefully from malformed localStorage JSON', () => {
     const storage = createMemoryStorage();
-    storage.setItem('gradient:calculator-state:v2', '{bad-json');
-    storage.setItem('gradient:history:v2', 'not-an-array');
+    storage.setItem('paperbro:calculator-state:v1', '{bad-json');
+    storage.setItem('paperbro:history:v1', 'not-an-array');
 
     const restored = loadCalculatorState(storage);
     expect(restored.rules.moduleWeight).toBe(40);

@@ -9,10 +9,10 @@ import { createDefaultRules, createDefaultSubjects } from './rules';
 import { createId } from './validation';
 
 const STORAGE_KEYS = {
-  state: 'gradient:calculator-state:v2',
-  history: 'gradient:history:v2',
-  theme: 'gradient:theme:v1',
-  profiles: 'gradient:profiles:v1',
+  state: 'paperbro:calculator-state:v1',
+  history: 'paperbro:history:v1',
+  theme: 'paperbro:theme:v1',
+  profiles: 'paperbro:profiles:v1',
 } as const;
 
 export const DEFAULT_PROFILE = 'Paper 1';

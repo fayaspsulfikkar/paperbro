@@ -65,7 +65,7 @@ export function Header({
           className="inline-flex items-center gap-2 text-[var(--fg)] no-underline"
         >
           <Logo size={20} />
-          <span className="text-[14.5px] font-semibold tracking-[-0.02em]">Gradient</span>
+          <span className="text-[14.5px] font-semibold tracking-[-0.02em]">PaperBro</span>
         </a>
 
         <div className="relative" ref={menuRef}>

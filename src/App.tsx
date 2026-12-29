@@ -154,7 +154,7 @@ export default function App() {
       <section className="hidden print-only p-4 text-[#0a0a0a]">
         <div className="flex items-baseline justify-between border-b border-black/15 pb-3">
           <div>
-            <h1 className="text-xl font-semibold">Gradient — Semester Exam Report</h1>
+            <h1 className="text-xl font-semibold">PaperBro — Semester Exam Report</h1>
             <p className="text-xs text-neutral-600">
               {getCategoryFullLabel(calc.state.category)} · Profile: {calc.state.activeProfile}
             </p>

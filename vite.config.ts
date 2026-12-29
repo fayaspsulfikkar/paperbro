@@ -12,8 +12,8 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['favicon.svg', 'pwa-icon.svg'],
       manifest: {
-        name: 'Gradient — Semester Exam Calculator',
-        short_name: 'Gradient',
+        name: 'PaperBro — Semester Exam Calculator',
+        short_name: 'PaperBro',
         description:
           'Simple, mathematically exact semester exam calculator supporting Regular, PAP, and custom targets.',
         theme_color: '#000000',

@@ -1,8 +1,8 @@
-# Gradient — Semester Exam Calculator
+# PaperBro — Semester Exam Calculator
 
 A minimal, mathematically exact, offline-capable web application for calculating required semester paper examination marks based on the verified `40 + 60 = 100` examination structure.
 
-**Live Website:** https://gradient-exam-calculator.vercel.app
+**Live Website:** https://paperbro.vercel.app
 
 ## Examination Structure
 

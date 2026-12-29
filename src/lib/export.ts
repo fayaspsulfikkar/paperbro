@@ -80,7 +80,7 @@ export function generateReportPngDataUrl(payload: ExportReportPayload): string {
 
   ctx.font = '600 28px "Geist Variable", "Geist", Inter, system-ui, sans-serif';
   ctx.fillStyle = fg;
-  ctx.fillText('Gradient', pad + 56, pad + 26);
+  ctx.fillText('PaperBro', pad + 56, pad + 26);
 
   ctx.font = '400 17px "Geist Variable", "Geist", Inter, system-ui, sans-serif';
   ctx.fillStyle = muted;
@@ -258,7 +258,7 @@ export function downloadReportPng(payload: ExportReportPayload): void {
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-|-$/g, '');
-  link.download = `gradient-${slug || 'exam-report'}.png`;
+  link.download = `paperbro-${slug || 'exam-report'}.png`;
   link.href = dataUrl;
   link.click();
 }
